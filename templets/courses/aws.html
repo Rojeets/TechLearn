@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TechLearn - AWS Cloud Practitioner</title>
+    <link href="../../assets/css/header_footer.css" rel="stylesheet" />
+    <link href="../../assets/css/coursedetail.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+</head>
+
+<body>
+    <!-- Header Navigation -->
+    <header class="header">
+        <nav class="nav container">
+            <div class="nav-left">
+                <button class="logo-btn" onclick="navigateTo('home')">
+                    <i class="fas fa-graduation-cap icon"></i> TechLearn
+                </button>
+            </div>
+            <div class="nav-links desktop-only">
+                <button class="nav-link" onclick="navigateTo('home')">Home</button>
+                <button class="nav-link" onclick="navigateTo('courses')">Courses</button>
+                <button class="nav-link" onclick="navigateTo('workshops')">Workshops</button>
+                <button class="nav-link" onclick="navigateTo('resources')">Resources</button>
+                <button class="nav-link" onclick="navigateTo('blog')">Blog</button>
+                <button class="nav-link" onclick="navigateTo('community')">Community</button>
+            </div>
+            <div class="nav-right">
+                <button class="login-btn" onclick="navigateTo('login')">Login</button>
+                <button class="mobile-menu-btn mobile-only" id="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+            <div class="mobile-menu hidden mobile-only" id="mobile-menu">
+                <button class="mobile-nav-link" onclick="navigateTo('home')">Home</button>
+                <button class="mobile-nav-link" onclick="navigateTo('courses')">Courses</button>
+                <button class="mobile-nav-link" onclick="navigateTo('workshops')">Workshops</button>
+                <button class="mobile-nav-link" onclick="navigateTo('resources')">Resources</button>
+                <button class="mobile-nav-link" onclick="navigateTo('blog')">Blog</button>
+                <button class="mobile-nav-link" onclick="navigateTo('community')">Community</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="page">
+        <!-- Course Detail Page -->
+        <section class="course-detail-section">
+            <div class="container">
+                <div class="course-card">
+                    <h1 class="course-title">AWS Cloud Practitioner</h1>
+                    <p class="course-subtitle">Hands-on training for AWS cloud computing services.</p>
+
+                    <div class="course-grid">
+                        <img src="https://miro.medium.com/1*wN1FTb-Dt9HZV2rH72isTw.jpeg" alt="AWS Cloud"
+                            class="course-image" onerror="this.style.display='none'">
+                        <div class="course-overview">
+                            <h2 class="section-title">Course Overview</h2>
+                            <p class="course-description">This beginner-level course introduces you to the fundamentals of AWS cloud computing. Gain hands-on experience with core AWS services and cloud concepts.</p>
+                            <div class="what-you-learn">
+                                <h3>What you'll learn:</h3>
+                                <ul>
+                                    <li>Basics of AWS Cloud</li>
+                                    <li>AWS core services overview</li>
+                                    <li>Cloud security best practices</li>
+                                    <li>Hands-on labs and demos</li>
+                                    <li>Preparing for AWS certification</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="course-details">
+                        <h2 class="section-title">Course Details</h2>
+                        <div class="details-grid">
+                            <div class="detail-item">
+                                <div class="detail-value">30+</div>
+                                <div class="detail-label">Hours of Content</div>
+                            </div>
+                            <div class="detail-item">
+                                <div class="detail-value">5</div>
+                                <div class="detail-label">Projects</div>
+                            </div>
+                            <div class="detail-item">
+                                <div class="detail-value">Lifetime</div>
+                                <div class="detail-label">Access</div>
+                            </div>
+                            <div class="detail-item">
+                                <div class="detail-value">4.6/5</div>
+                                <div class="detail-label">Rating</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="instructor-bio">
+                        <h2 class="section-title">Meet Your Instructor</h2>
+                        <div class="instructor-profile">
+                            <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Instructor"
+                                class="instructor-photo">
+                            <div>
+                                <h3 class="instructor-name">Jane Smith</h3>
+                                <p class="instructor-info">AWS Certified Solutions Architect with 8+ years experience in cloud infrastructure and training.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonials">
+                        <h2 class="section-title">What Our Students Say</h2>
+                        <div class="testimonials-grid">
+                            <div class="testimonial">
+                                <p class="testimonial-text">“The hands-on labs helped me understand AWS services practically.”</p>
+                                <p class="testimonial-author">– Alex M.</p>
+                            </div>
+                            <div class="testimonial">
+                                <p class="testimonial-text">“Great beginner course for getting started with cloud computing.”</p>
+                                <p class="testimonial-author">– Priya R.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq">
+                        <h2 class="section-title">Frequently Asked Questions</h2>
+                        <div class="faq-item">
+                            <h3>Do I need prior cloud experience?</h3>
+                            <p>No prior cloud experience is required to take this beginner-level course.</p>
+                        </div>
+                        <div class="faq-item">
+                            <h3>Is there a certification?</h3>
+                            <p>Yes, this course prepares you for the AWS Certified Cloud Practitioner exam.</p>
+                        </div>
+                        <div class="faq-item">
+                            <h3>Can I access the course after completion?</h3>
+                            <p>Yes, lifetime access to course materials and updates is included.</p>
+                        </div>
+                    </div>
+
+                    <div class="cta">
+                        <button class="enroll-btn">Enroll Now - $129</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div>
+                <h3>TechLearn</h3>
+                <p>Empowering the next generation of technology professionals through quality education.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><button class="footer-link" onclick="navigateTo('courses')">Courses</button></li>
+                    <li><button class="footer-link" onclick="navigateTo('workshops')">Workshops</button></li>
+                    <li><button class="footer-link" onclick="navigateTo('resources')">Resources</button></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Support</h4>
+                <ul>
+                    <li><button class="footer-link" onclick="navigateTo('contact')">Contact Us</button></li>
+                    <li><button class="footer-link" onclick="navigateTo('about')">About</button></li>
+                    <li><a class="footer-link" href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Connect</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2024 TechLearn. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../../assets/script.js"></script>
+</body>
+
+</html>

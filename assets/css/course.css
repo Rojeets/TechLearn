@@ -1,0 +1,144 @@
+/* Scope all course-related styles to avoid affecting global layout */
+
+/* Container Layout */
+.courses-section .container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 3rem 0;
+}
+
+/* Title & Subtitle */
+.courses-section .title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: #1f2937; /* gray-800 */
+  text-align: center;
+}
+
+.courses-section .subtitle {
+  font-size: 1.1rem;
+  color: #6b7280; /* gray-500 */
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+/* Filters */
+.courses-section .filters {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+  justify-content: center;
+}
+
+.courses-section .select-filter,
+.courses-section .search-input {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  border: 1px solid #d1d5db; /* gray-300 */
+  border-radius: 0.5rem;
+  background-color: #fff;
+}
+
+.courses-section .search-input {
+  flex: 1;
+  min-width: 200px;
+}
+
+/* Course Grid */
+.courses-section .course-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+/* Course Card */
+.courses-section .course-card {
+  background-color: #ffffff;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.courses-section .course-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+}
+
+.courses-section .course-image {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.courses-section .course-content {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.courses-section .course-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #1f2937; /* gray-800 */
+  margin-bottom: 0.5rem;
+}
+
+.courses-section .course-desc {
+  flex: 1;
+  font-size: 1rem;
+  color: #4b5563; /* gray-600 */
+  margin-bottom: 1rem;
+}
+
+.courses-section .course-footer {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  color: #6b7280; /* gray-500 */
+  margin-bottom: 1rem;
+}
+
+.courses-section .rating {
+  color: #f59e0b; /* amber-500 */
+}
+
+.courses-section .price {
+  color: #10b981; /* green-500 */
+  font-weight: bold;
+}
+
+/* Button */
+.courses-section .course-btn {
+  background-color: #2563eb; /* blue-600 */
+  color: #ffffff;
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.courses-section .course-btn:hover {
+  background-color: #1e40af; /* blue-800 */
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .courses-section .filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .courses-section .search-input {
+    width: 100%;
+  }
+}

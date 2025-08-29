@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TechLearn - Technology Education Platform</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="../assets/css/header_footer.css" />
+    <link rel="stylesheet" href="../assets/css/contact.css" />
+</head>
+
+<body>
+    <!-- Header Navigation -->
+    <header class="header">
+        <nav class="nav container">
+            <div class="nav-left">
+                <button class="logo-btn" onclick="navigateTo('home')">
+                    <i class="fas fa-graduation-cap icon"></i> TechLearn
+                </button>
+            </div>
+            <div class="nav-links desktop-only">
+                <button class="nav-link" onclick="navigateTo('home')">Home</button>
+                <button class="nav-link" onclick="navigateTo('courses')">Courses</button>
+                <button class="nav-link" onclick="navigateTo('workshops')">Workshops</button>
+                <button class="nav-link" onclick="navigateTo('resources')">Resources</button>
+                <button class="nav-link" onclick="navigateTo('blog')">Blog</button>
+                <button class="nav-link" onclick="navigateTo('community')">Community</button>
+            </div>
+            <div class="nav-right">
+                <button class="login-btn" onclick="navigateTo('login')">Login</button>
+                <button class="mobile-menu-btn mobile-only" id="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+            <div class="mobile-menu hidden mobile-only" id="mobile-menu">
+                <button class="mobile-nav-link" onclick="navigateTo('home')">Home</button>
+                <button class="mobile-nav-link" onclick="navigateTo('courses')">Courses</button>
+                <button class="mobile-nav-link" onclick="navigateTo('workshops')">Workshops</button>
+                <button class="mobile-nav-link" onclick="navigateTo('resources')">Resources</button>
+                <button class="mobile-nav-link" onclick="navigateTo('blog')">Blog</button>
+                <button class="mobile-nav-link" onclick="navigateTo('community')">Community</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <section class="contact-section">
+            <div class="container">
+                <h1 class="section-title">Contact Us</h1>
+                <div class="contact-wrapper">
+                    <div class="contact-form">
+                        <h2 class="form-title">Get in Touch</h2>
+                        <form>
+                            <input type="text" placeholder="Your Name" required />
+                            <input type="email" placeholder="Your Email" required />
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                            <button type="submit">Send Message</button>
+                        </form>
+                    </div>
+                    <div class="contact-info">
+                        <h3>Contact Information</h3>
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>hello@techlearn.com</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>123 Tech Street, San Francisco, CA 94103</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div>
+                <h3>TechLearn</h3>
+                <p>Empowering the next generation of technology professionals through quality education.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><button class="footer-link" onclick="navigateTo('courses')">Courses</button></li>
+                    <li><button class="footer-link" onclick="navigateTo('workshops')">Workshops</button></li>
+                    <li><button class="footer-link" onclick="navigateTo('resources')">Resources</button></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Support</h4>
+                <ul>
+                    <li><button class="footer-link" onclick="navigateTo('contact')">Contact Us</button></li>
+                    <li><button class="footer-link" onclick="navigateTo('about')">About</button></li>
+                    <li><a class="footer-link" href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Connect</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2024 TechLearn. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../assets/script.js"></script>
+</body>
+
+</html>

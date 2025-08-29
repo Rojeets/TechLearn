@@ -1,0 +1,114 @@
+/* Container same as in header_footer.css */
+
+/* Workshops Section */
+
+.workshops-section {
+  background-color: #f3f4f6; /* Tailwind gray-100 */
+  padding: 3rem 1.5rem;
+  font-family: sans-serif;
+}
+
+.workshops-section .container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Heading */
+.text-center {
+  text-align: center;
+}
+
+.workshops-section h1 {
+  font-size: 2.25rem; /* text-4xl */
+  font-weight: 700;
+  margin-bottom: 2rem;
+  color: #111827; /* Tailwind gray-900 */
+}
+
+/* Description paragraph */
+.section-description {
+  font-size: 1.125rem; /* text-xl */
+  color: #4b5563; /* gray-600 */
+  margin-bottom: 3rem;
+  max-width: 48rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Grid for workshops */
+.workshops-grid {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: 1fr 1fr;
+}
+
+/* Workshop Cards */
+.workshop-card {
+  background-color: white;
+  border-radius: 0.75rem;
+  box-shadow: 0 1px 3px rgb(0 0 0 / 0.1);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.3s ease;
+}
+
+.workshop-card:hover {
+  box-shadow: 0 10px 15px rgb(0 0 0 / 0.15);
+}
+
+.workshop-card img {
+  width: 100%;
+  height: 12rem; /* 48 */
+  object-fit: cover;
+}
+
+.workshop-info {
+  padding: 1.5rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.workshop-info h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #111827;
+}
+
+.workshop-info p {
+  color: #4b5563;
+  margin-bottom: 1rem;
+  flex-grow: 0;
+}
+
+.workshop-info p:last-child {
+  color: #6b7280; /* gray-500 */
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.workshop-info p:last-child i {
+  color: #6b7280;
+}
+
+/* Register button */
+.workshop-info button {
+  align-self: start;
+  background-color: #2563eb;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.workshop-info button:hover {
+  background-color: #1d4ed8; /* blue-700 */
+}

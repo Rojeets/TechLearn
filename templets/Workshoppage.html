@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TechLearn - Workshops</title>
+  <link rel="stylesheet" href="../assets/css/header_footer.css" />
+  <link rel="stylesheet" href="../assets/css/workshop.css" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <nav class="nav container">
+      <div class="nav-left">
+        <button class="logo-btn" onclick="navigateTo('home')">
+          <i class="fas fa-graduation-cap icon"></i> TechLearn
+        </button>
+      </div>
+      <div class="nav-links desktop-only">
+        <button class="nav-link" onclick="navigateTo('home')">Home</button>
+        <button class="nav-link" onclick="navigateTo('courses')">Courses</button>
+        <button class="nav-link" onclick="navigateTo('workshops')">Workshops</button>
+        <button class="nav-link" onclick="navigateTo('resources')">Resources</button>
+        <button class="nav-link" onclick="navigateTo('blog')">Blog</button>
+        <button class="nav-link" onclick="navigateTo('community')">Community</button>
+      </div>
+      <div class="nav-right">
+        <button class="login-btn" onclick="navigateTo('login')">Login</button>
+        <button class="mobile-menu-btn mobile-only" id="mobile-menu-btn">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+      <div class="mobile-menu hidden mobile-only" id="mobile-menu">
+        <button class="mobile-nav-link" onclick="navigateTo('home')">Home</button>
+        <button class="mobile-nav-link" onclick="navigateTo('courses')">Courses</button>
+        <button class="mobile-nav-link" onclick="navigateTo('workshops')">Workshops</button>
+        <button class="mobile-nav-link" onclick="navigateTo('resources')">Resources</button>
+        <button class="mobile-nav-link" onclick="navigateTo('blog')">Blog</button>
+        <button class="mobile-nav-link" onclick="navigateTo('community')">Community</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Workshops Section -->
+  <main>
+    <section class="workshops-section">
+      <div class="container">
+        <h1 class="text-center">Workshops & Events</h1>
+        <p class="section-description">
+          Interactive live sessions with industry experts covering cutting-edge technologies.
+        </p>
+
+        <div class="workshops-grid">
+          <!-- Workshop 1 -->
+          <div class="workshop-card">
+            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/331a0d8f-362c-4682-8a97-e3fae7938b3d.png" alt="Web Dev Workshop" />
+            <div class="workshop-info">
+              <h3>Full Stack Web Development</h3>
+              <p>Hands-on workshop on building responsive websites using HTML, CSS, JavaScript, and modern frameworks.</p>
+              <p><i class="fas fa-calendar-alt"></i> 12 Sept 2025 | Online</p>
+              <button>Register</button>
+            </div>
+          </div>
+
+          <!-- Workshop 2 -->
+          <div class="workshop-card">
+            <img src="https://www.krmangalam.edu.in/wp-content/uploads/2024/02/324bs_ArtificialIntelligenceMachineLearning.webp" alt="AI Workshop" />
+            <div class="workshop-info">
+              <h3>AI & Machine Learning</h3>
+              <p>Learn the fundamentals of artificial intelligence, machine learning models, and practical use cases.</p>
+              <p><i class="fas fa-calendar-alt"></i> 18 Sept 2025 | Tech Hub, Kathmandu</p>
+              <button>Register</button>
+            </div>
+          </div>
+
+          <!-- Workshop 3 -->
+          <div class="workshop-card">
+            <img src="https://www.itpt.co.uk/wp-content/uploads/2023/09/Cyber-Security-Essential.jpg" alt="Cybersecurity Workshop" />
+            <div class="workshop-info">
+              <h3>Cybersecurity Essentials</h3>
+              <p>Understand security threats, ethical hacking basics, and defensive strategies for real-world applications.</p>
+              <p><i class="fas fa-calendar-alt"></i> 25 Sept 2025 | Online</p>
+              <button>Register</button>
+            </div>
+          </div>
+
+          <!-- Workshop 4 -->
+          <div class="workshop-card">
+            <img src="https://d1aeya7jd2fyco.cloudfront.net/thumbnail/online-cloud-computing-bootcamp.webp" alt="Cloud Workshop" />
+            <div class="workshop-info">
+              <h3>Cloud Computing Bootcamp</h3>
+              <p>Get started with AWS, Azure, and Google Cloud with practical labs and deployment examples.</p>
+              <p><i class="fas fa-calendar-alt"></i> 30 Sept 2025 | Tech Park, Pokhara</p>
+              <button>Register</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <h3>TechLearn</h3>
+        <p>Empowering the next generation of technology professionals through quality education.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><button class="footer-link" onclick="navigateTo('courses')">Courses</button></li>
+          <li><button class="footer-link" onclick="navigateTo('workshops')">Workshops</button></li>
+          <li><button class="footer-link" onclick="navigateTo('resources')">Resources</button></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <ul>
+          <li><button class="footer-link" onclick="navigateTo('contact')">Contact Us</button></li>
+          <li><button class="footer-link" onclick="navigateTo('about')">About</button></li>
+          <li><a class="footer-link" href="#">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="#"><i class="fab fa-github"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 TechLearn. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../assets/script.js"></script>
+</body>
+</html>

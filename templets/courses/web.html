@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TechLearn - Technology Education Platform</title>
+    <link href="../../assets/css/header_footer.css" rel="stylesheet" />
+    <link href="../../assets/css/coursedetail.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+</head>
+
+<body>
+    <!-- Header Navigation -->
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav container">
+            <div class="nav-left">
+                <button class="logo-btn" onclick="navigateTo('home')">
+                    <i class="fas fa-graduation-cap icon"></i> TechLearn
+                </button>
+            </div>
+            <div class="nav-links desktop-only">
+                <button class="nav-link" onclick="navigateTo('home')">Home</button>
+                <button class="nav-link" onclick="navigateTo('courses')">Courses</button>
+                <button class="nav-link" onclick="navigateTo('workshops')">Workshops</button>
+                <button class="nav-link" onclick="navigateTo('resources')">Resources</button>
+                <button class="nav-link" onclick="navigateTo('blog')">Blog</button>
+                <button class="nav-link" onclick="navigateTo('community')">Community</button>
+            </div>
+            <div class="nav-right">
+                <button class="login-btn" onclick="navigateTo('login')">Login</button>
+                <button class="mobile-menu-btn mobile-only" id="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+            <div class="mobile-menu hidden mobile-only" id="mobile-menu">
+                <button class="mobile-nav-link" onclick="navigateTo('home')">Home</button>
+                <button class="mobile-nav-link" onclick="navigateTo('courses')">Courses</button>
+                <button class="mobile-nav-link" onclick="navigateTo('workshops')">Workshops</button>
+                <button class="mobile-nav-link" onclick="navigateTo('resources')">Resources</button>
+                <button class="mobile-nav-link" onclick="navigateTo('blog')">Blog</button>
+                <button class="mobile-nav-link" onclick="navigateTo('community')">Community</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="page">
+        <!-- Course Detail Page -->
+        <section class="course-detail-section">
+            <div class="container">
+                <div class="course-card">
+                    <h1 class="course-title">Full Stack Web Development</h1>
+                    <p class="course-subtitle">Master modern web development with React, Node.js, and MongoDB</p>
+
+                    <div class="course-grid">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/3545a809-b46b-48bd-b1b7-0e52f2aa961d.png"
+                            alt="Full stack development workspace showing multiple monitors with code and development tools"
+                            class="course-image" onerror="this.style.display='none'">
+                        <div class="course-overview">
+                            <h2 class="section-title">Course Overview</h2>
+                            <p class="course-description">This comprehensive course covers everything you need to become
+                                a full-stack developer. Learn frontend with React, backend with Node.js, and database
+                                management with MongoDB.</p>
+                            <div class="what-you-learn">
+                                <h3>What you'll learn:</h3>
+                                <ul>
+                                    <li>React.js fundamentals and advanced concepts</li>
+                                    <li>Node.js and Express.js for backend development</li>
+                                    <li>MongoDB database management</li>
+                                    <li>RESTful API design</li>
+                                    <li>Authentication and authorization</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="course-details">
+                        <h2 class="section-title">Course Details</h2>
+                        <div class="details-grid">
+                            <div class="detail-item">
+                                <div class="detail-value">60+</div>
+                                <div class="detail-label">Hours of Content</div>
+                            </div>
+                            <div class="detail-item">
+                                <div class="detail-value">12</div>
+                                <div class="detail-label">Projects</div>
+                            </div>
+                            <div class="detail-item">
+                                <div class="detail-value">Lifetime</div>
+                                <div class="detail-label">Access</div>
+                            </div>
+                            <div class="detail-item">
+                                <div class="detail-value">4.9/5</div>
+                                <div class="detail-label">Rating</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="instructor-bio">
+                        <h2 class="section-title">Meet Your Instructor</h2>
+                        <div class="instructor-profile">
+                            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Instructor"
+                                class="instructor-photo">
+                            <div>
+                                <h3 class="instructor-name">John Doe</h3>
+                                <p class="instructor-info">Senior Software Engineer at Google, 10+ years experience in
+                                    web technologies, mentor to 5000+ students worldwide.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonials">
+                        <h2 class="section-title">What Our Students Say</h2>
+                        <div class="testimonials-grid">
+                            <div class="testimonial">
+                                <p class="testimonial-text">“This course transformed my career. I landed a full-stack
+                                    developer job within 3 months of completion.”</p>
+                                <p class="testimonial-author">– Sarah K.</p>
+                            </div>
+                            <div class="testimonial">
+                                <p class="testimonial-text">“The projects are real-world and practical. Highly recommend
+                                    this course to anyone serious about web dev.”</p>
+                                <p class="testimonial-author">– Amit P.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq">
+                        <h2 class="section-title">Frequently Asked Questions</h2>
+                        <div class="faq-item">
+                            <h3>Do I need prior coding knowledge?</h3>
+                            <p>Basic understanding of HTML, CSS, and JavaScript is recommended but not mandatory.</p>
+                        </div>
+                        <div class="faq-item">
+                            <h3>Is there any certification?</h3>
+                            <p>Yes, you will receive a certificate upon successful completion of the course.</p>
+                        </div>
+                        <div class="faq-item">
+                            <h3>Can I access the course after completion?</h3>
+                            <p>Absolutely! You get lifetime access to all course materials and updates.</p>
+                        </div>
+                    </div>
+
+                    <div class="cta">
+                        <button class="enroll-btn">Enroll Now - $199</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="footer-grid">
+            <div>
+                <h3>TechLearn</h3>
+                <p>Empowering the next generation of technology professionals through quality education.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><button class="footer-link" onclick="navigateTo('courses')">Courses</button></li>
+                    <li><button class="footer-link" onclick="navigateTo('workshops')">Workshops</button></li>
+                    <li><button class="footer-link" onclick="navigateTo('resources')">Resources</button></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Support</h4>
+                <ul>
+                    <li><button class="footer-link" onclick="navigateTo('contact')">Contact Us</button></li>
+                    <li><button class="footer-link" onclick="navigateTo('about')">About</button></li>
+                    <li><a class="footer-link" href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Connect</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2024 TechLearn. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../../assets/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TechLearn - Courses</title>
+    <link rel="stylesheet" href="../assets/css/header_footer.css" />
+    <link rel="stylesheet" href="../assets/css/course.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+</head>
+
+<body>
+    <!-- Header Navigation -->
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav container">
+            <div class="nav-left">
+                <button class="logo-btn" onclick="navigateTo('home')">
+                    <i class="fas fa-graduation-cap icon"></i> TechLearn
+                </button>
+            </div>
+            <div class="nav-links desktop-only">
+                <button class="nav-link" onclick="navigateTo('home')">Home</button>
+                <button class="nav-link" onclick="navigateTo('courses')">Courses</button>
+                <button class="nav-link" onclick="navigateTo('workshops')">Workshops</button>
+                <button class="nav-link" onclick="navigateTo('resources')">Resources</button>
+                <button class="nav-link" onclick="navigateTo('blog')">Blog</button>
+                <button class="nav-link" onclick="navigateTo('community')">Community</button>
+            </div>
+            <div class="nav-right">
+                <button class="login-btn" onclick="navigateTo('login')">Login</button>
+                <button class="mobile-menu-btn mobile-only" id="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+            <div class="mobile-menu hidden mobile-only" id="mobile-menu">
+                <button class="mobile-nav-link" onclick="navigateTo('home')">Home</button>
+                <button class="mobile-nav-link" onclick="navigateTo('courses')">Courses</button>
+                <button class="mobile-nav-link" onclick="navigateTo('workshops')">Workshops</button>
+                <button class="mobile-nav-link" onclick="navigateTo('resources')">Resources</button>
+                <button class="mobile-nav-link" onclick="navigateTo('blog')">Blog</button>
+                <button class="mobile-nav-link" onclick="navigateTo('community')">Community</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="courses-section">
+            <div class="container">
+                <h1 class="title">Our Courses</h1>
+                <p class="subtitle">
+                    Comprehensive technology courses designed to take you from beginner
+                    to expert.
+                </p>
+
+                <!-- Filter & Search -->
+                <div class="filters">
+                    <select id="categoryFilter" class="select-filter">
+                        <option value="">All Categories</option>
+                        <option value="Web Development">Web Development</option>
+                        <option value="Data Science">Data Science</option>
+                        <option value="Cloud Computing">Cloud Computing</option>
+                        <option value="Cybersecurity">Cybersecurity</option>
+                    </select>
+
+                    <select id="levelFilter" class="select-filter">
+                        <option value="">All Levels</option>
+                        <option value="Beginner">Beginner</option>
+                        <option value="Intermediate">Intermediate</option>
+                        <option value="Advanced">Advanced</option>
+                    </select>
+
+                    <input type="text" id="searchInput" placeholder="Search courses..." class="search-input" />
+                </div>
+
+                <!-- Course Grid -->
+                <div id="courseGrid" class="course-grid">
+                    <!-- Course 1 -->
+                    <div class="course-card" data-title="Python Programming Mastery" data-category="Data Science"
+                        data-level="Beginner">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/331a0d8f-362c-4682-8a97-e3fae7938b3d.png"
+                            alt="Python Programming" class="course-image" />
+                        <div class="course-content">
+                            <h3 class="course-title">Python Programming Mastery</h3>
+                            <p class="course-desc">
+                                Complete Python course from basics to advanced topics.
+                            </p>
+                            <div class="course-footer">
+                                <span class="rating">★★★★★ (4.9)</span>
+                                <span class="price">$149</span>
+                            </div>
+                            <button onclick="navigateTo('python_programming_mastery')" class="course-btn">
+                                View Course Details
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Course 2 -->
+                    <div class="course-card" data-title="Full-Stack Web Development" data-category="Web Development"
+                        data-level="Intermediate">
+                        <img src="https://lh7-rt.googleusercontent.com/docsz/AD_4nXfWkg8qxZwCLc1l-HBFDa0EsYDJ8kTPn7RDwhPZxV1MwsVluV4yz23j4Kn6z4aGXMZCM3iZC-fnisnSrMRG9tz1eIgafQIgi8Y9ONltBYDR_zW34m_yxdI6EY7SM0QuC1WOqmioZg?key=R8SoOnKaHT5szlPzDsdpSd2e"
+                            alt="Full-Stack Web Development" class="course-image" />
+                        <div class="course-content">
+                            <h3 class="course-title">Full-Stack Web Development</h3>
+                            <p class="course-desc">
+                                Learn HTML, CSS, JavaScript, React, Node.js & more.
+                            </p>
+                            <div class="course-footer">
+                                <span class="rating">★★★★☆ (4.7)</span>
+                                <span class="price">$199</span>
+                            </div>
+                            <button onclick="navigateTo('Full_Stack_Web_Development')" class="course-btn">
+                                View Course Details
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Course 3 -->
+                    <div class="course-card" data-title="Data Science with Python" data-category="Data Science"
+                        data-level="Intermediate">
+                        <img src="https://www.accuwebhosting.com/blog/wp-content/uploads/2023/06/pythom-data-science.jpg"
+                            alt="Data Science" class="course-image" />
+                        <div class="course-content">
+                            <h3 class="course-title">Data Science with Python</h3>
+                            <p class="course-desc">
+                                Master data analysis, visualization, and machine learning.
+                            </p>
+                            <div class="course-footer">
+                                <span class="rating">★★★★★ (4.8)</span>
+                                <span class="price">$179</span>
+                            </div>
+                            <button onclick="navigateTo('data_science_python')" class="course-btn">
+                                View Course Details
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Course 4 -->
+                    <div class="course-card" data-title="AWS Cloud Practitioner" data-category="Cloud Computing"
+                        data-level="Beginner">
+                        <img src="https://miro.medium.com/1*wN1FTb-Dt9HZV2rH72isTw.jpeg" alt="AWS Cloud"
+                            class="course-image" />
+                        <div class="course-content">
+                            <h3 class="course-title">AWS Cloud Practitioner</h3>
+                            <p class="course-desc">
+                                Hands-on training for AWS cloud computing services.
+                            </p>
+                            <div class="course-footer">
+                                <span class="rating">★★★★☆ (4.6)</span>
+                                <span class="price">$129</span>
+                            </div>
+                            <button onclick="navigateTo('aws_cloud_practitioner')" class="course-btn">
+                                View Course Details
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Course 5 -->
+                    <div class="course-card" data-title="Cybersecurity Fundamentals" data-category="Cybersecurity"
+                        data-level="Beginner">
+                        <img src="https://m.media-amazon.com/images/I/71Yh1DLCePL._UF350,350_QL50_.jpg"
+                            alt="Cybersecurity" class="course-image" />
+                        <div class="course-content">
+                            <h3 class="course-title">Cybersecurity Fundamentals</h3>
+                            <p class="course-desc">
+                                Protect systems, networks, and applications from threats.
+                            </p>
+                            <div class="course-footer">
+                                <span class="rating">★★★★☆ (4.5)</span>
+                                <span class="price">$159</span>
+                            </div>
+                            <button onclick="navigateTo('cybersecurity_fundamentals')" class="course-btn">
+                                View Course Details
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Course 6 -->
+                    <div class="course-card" data-title="AI & Machine Learning" data-category="AI & Machine Learning"
+                        data-level="Advanced">
+                        <img src="https://www.krmangalam.edu.in/wp-content/uploads/2024/02/324bs_ArtificialIntelligenceMachineLearning.webp"
+                            alt="AI & Machine Learning" class="course-image" />
+                        <div class="course-content">
+                            <h3 class="course-title">AI & Machine Learning</h3>
+                            <p class="course-desc">
+                                Dive into deep learning, neural networks, and AI projects.
+                            </p>
+                            <div class="course-footer">
+                                <span class="rating">★★★★★ (4.9)</span>
+                                <span class="price">$249</span>
+                            </div>
+                            <button onclick="navigateTo('ai_machine_learning')" class="course-btn">
+                                View Course Details
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Course 7 -->
+                    <div class="course-card" data-title="AI for Everyone" data-category="AI & Machine Learning"
+                        data-level="Beginner">
+                        <img src="https://home-wordpress.deeplearning.ai/wp-content/uploads/2023/10/1Tagline2_Generative_AI_for_Everyone_Banner_2070x1080_F-1-1.png"
+                            alt="AI for Everyone" class="course-image" />
+                        <div class="course-content">
+                            <h3 class="course-title">AI for Everyone</h3>
+                            <p class="course-desc">
+                                Introduction to AI concepts for non-technical learners.
+                            </p>
+                            <div class="course-footer">
+                                <span class="rating">★★★★☆ (4.6)</span>
+                                <span class="price">$99</span>
+                            </div>
+                            <button onclick="navigateTo('ai_for_everyone')" class="course-btn">
+                                View Course Details
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Course 8 -->
+                    <div class="course-card" data-title="Advanced Cybersecurity" data-category="Cybersecurity"
+                        data-level="Advanced">
+                        <img src="https://www.singtel.com/content/dam/singtel/business/sb/articles/smebc-advance-cybersecurity-smb-2022.jpg"
+                            alt="Advanced Cybersecurity" class="course-image" />
+                        <div class="course-content">
+                            <h3 class="course-title">Advanced Cybersecurity</h3>
+                            <p class="course-desc">
+                                In-depth techniques for advanced network and system security.
+                            </p>
+                            <div class="course-footer">
+                                <span class="rating">★★★★★ (4.8)</span>
+                                <span class="price">$199</span>
+                            </div>
+                            <button onclick="navigateTo('advanced_cybersecurity')" class="course-btn">
+                                View Course Details
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Course 9 -->
+                    <div class="course-card" data-title="Cloud Architecture with AWS" data-category="Cloud Computing"
+                        data-level="Intermediate">
+                        <img src="https://www.tutorialspoint.com/amazon_web_services/images/architecture.jpg"
+                            alt="Cloud Architecture" class="course-image" />
+                        <div class="course-content">
+                            <h3 class="course-title">Cloud Architecture with AWS</h3>
+                            <p class="course-desc">
+                                Design and implement scalable cloud solutions using AWS
+                                services.
+                            </p>
+                            <div class="course-footer">
+                                <span class="rating">★★★★☆ (4.7)</span>
+                                <span class="price">$219</span>
+                            </div>
+                            <button onclick="navigateTo('cloud_architecture_aws')" class="course-btn">
+                                View Course Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div>
+                <h3>TechLearn</h3>
+                <p>
+                    Empowering the next generation of technology professionals through quality education.
+                </p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><button onclick="navigateTo('courses')" class="footer-link">Courses</button></li>
+                    <li><button onclick="navigateTo('workshops')" class="footer-link">Workshops</button></li>
+                    <li><button onclick="navigateTo('resources')" class="footer-link">Resources</button></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Support</h4>
+                <ul>
+                    <li><button onclick="navigateTo('contact')" class="footer-link">Contact Us</button></li>
+                    <li><button onclick="navigateTo('about')" class="footer-link">About</button></li>
+                    <li><a href="#" class="footer-link">FAQ</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Connect</h4>
+                <div class="social-icons">
+                    <a href="#" class="footer-link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="footer-link"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="footer-link"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2024 TechLearn. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="../assets/course.js"></script>
+    <script src="../assets/script.js"></script>
+</body>
+
+</html>

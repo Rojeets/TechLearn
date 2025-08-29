@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TechLearn - Technology Education Platform</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="../assets/css/community.css" />
+    <link rel="stylesheet" href="../assets/css/header_footer.css">
+</head>
+
+<body class="body-bg font-sans">
+    <!-- Header Navigation -->
+    <header class="header">
+        <nav class="nav container">
+            <div class="nav-left">
+                <button class="logo-btn" onclick="navigateTo('home')">
+                    <i class="fas fa-graduation-cap icon"></i> TechLearn
+                </button>
+            </div>
+            <div class="nav-links desktop-only">
+                <button class="nav-link" onclick="navigateTo('home')">Home</button>
+                <button class="nav-link" onclick="navigateTo('courses')">Courses</button>
+                <button class="nav-link" onclick="navigateTo('workshops')">Workshops</button>
+                <button class="nav-link" onclick="navigateTo('resources')">Resources</button>
+                <button class="nav-link" onclick="navigateTo('blog')">Blog</button>
+                <button class="nav-link" onclick="navigateTo('community')">Community</button>
+            </div>
+            <div class="nav-right">
+                <button class="login-btn" onclick="navigateTo('login')">Login</button>
+                <button class="mobile-menu-btn mobile-only" id="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+            <div class="mobile-menu hidden mobile-only" id="mobile-menu">
+                <button class="mobile-nav-link" onclick="navigateTo('home')">Home</button>
+                <button class="mobile-nav-link" onclick="navigateTo('courses')">Courses</button>
+                <button class="mobile-nav-link" onclick="navigateTo('workshops')">Workshops</button>
+                <button class="mobile-nav-link" onclick="navigateTo('resources')">Resources</button>
+                <button class="mobile-nav-link" onclick="navigateTo('blog')">Blog</button>
+                <button class="mobile-nav-link" onclick="navigateTo('community')">Community</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <!-- Community Page -->
+        <div id="community" class="page">
+            <section class="community-section container">
+                <h1 class="title">Community Forum</h1>
+                <p class="subtitle">Connect with fellow learners and experts</p>
+
+                <div class="discussion-card">
+                    <div class="discussion-left">
+                        <h3 class="section-title">Join the Discussion</h3>
+                        <p class="description">Share knowledge, ask questions, and collaborate with our growing
+                            community of tech enthusiasts.</p>
+                        <button class="join-btn">Join Community</button>
+                    </div>
+                    <div class="discussion-right">
+                        <h4 class="section-subtitle">Popular Topics</h4>
+                        <ul class="topics-list">
+                            <li><i class="fas fa-comment topic-icon"></i>JavaScript Best Practices</li>
+                            <li><i class="fas fa-comment topic-icon"></i>Career Advancement Tips</li>
+                            <li><i class="fas fa-comment topic-icon"></i>Project Collaboration</li>
+                            <li><i class="fas fa-comment topic-icon"></i>AI & ML Discussions</li>
+                            <li><i class="fas fa-comment topic-icon"></i>Web Development Help</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h4 class="section-subtitle">Recent Posts</h4>
+                        <ul class="info-list">
+                            <li>How to improve JavaScript performance?</li>
+                            <li>Best online resources for Python learners</li>
+                            <li>Tips for remote collaboration in projects</li>
+                        </ul>
+                    </div>
+                    <div class="info-card">
+                        <h4 class="section-subtitle">Upcoming Events</h4>
+                        <ul class="info-list">
+                            <li>Web Dev Bootcamp - Aug 30</li>
+                            <li>AI Workshop - Sep 12</li>
+                            <li>Hackathon 2025 - Oct 5</li>
+                        </ul>
+                    </div>
+                    <div class="info-card">
+                        <h4 class="section-subtitle">Top Contributors</h4>
+                        <ul class="info-list">
+                            <li>Jeevan Kc</li>
+                            <li>Rupa Kulung Rai</li>
+                            <li>Tika Khanal</li>
+                            <li>Rojit Pokharel</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div>
+                <h3>TechLearn</h3>
+                <p>Empowering the next generation of technology professionals through quality education.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><button class="footer-link" onclick="navigateTo('courses')">Courses</button></li>
+                    <li><button class="footer-link" onclick="navigateTo('workshops')">Workshops</button></li>
+                    <li><button class="footer-link" onclick="navigateTo('resources')">Resources</button></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Support</h4>
+                <ul>
+                    <li><button class="footer-link" onclick="navigateTo('contact')">Contact Us</button></li>
+                    <li><button class="footer-link" onclick="navigateTo('about')">About</button></li>
+                    <li><a class="footer-link" href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Connect</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2024 TechLearn. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../assets/script.js"></script>
+</body>
+
+</html>

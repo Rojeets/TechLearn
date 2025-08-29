@@ -1,0 +1,72 @@
+/* Login container to center and limit width */
+.login-container {
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+  height: 90vh;
+  align-content: center;
+}
+
+/* Login card overrides if needed */
+.login-card {
+  padding: 2rem;
+}
+
+/* Login title adjustments */
+.login-title {
+  margin-bottom: 2rem;
+  text-align: center;
+  color: #111827; /* Matches .section-title color */
+}
+
+/* Form layout */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Form groups for spacing */
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Labels */
+.form-label {
+  margin-bottom: 0.5rem;
+  color: #4b5563; /* Tailwind gray-600 */
+  font-weight: 600;
+}
+
+/* Inputs */
+.form-input {
+  padding: 0.5rem 1rem;
+  border: 1px solid #d1d5db; /* Tailwind gray-300 */
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  font-family: inherit;
+  color: #374151; /* Tailwind gray-700 */
+  transition: border-color 0.3s ease;
+}
+
+.form-input:focus {
+  border-color: #2563eb; /* blue-600 */
+  outline: none;
+  box-shadow: 0 0 0 3px rgb(37 99 235 / 0.3); /* subtle blue focus */
+}
+
+/* Forgot password link */
+.forgot-password {
+  text-align: center;
+}
+
+.login-link {
+  color: #2563eb; /* blue-600 */
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.login-link:hover {
+  color: #1e40af; /* blue-700 */
+}

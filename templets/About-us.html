@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TechLearn - Technology Education Platform</title>
+  <link rel="stylesheet" href="../assets/css/header_footer.css" />
+  <link rel="stylesheet" href="../assets/css/about.css" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+</head>
+
+<body>
+  <!-- Header Navigation -->
+  <header class="header">
+    <nav class="container nav">
+      <div class="nav-left">
+        <button onclick="navigateTo('home')" class="logo-btn">
+          <i class="fas fa-graduation-cap icon"></i>
+          TechLearn
+        </button>
+      </div>
+
+      <div class="nav-links desktop-only">
+        <button onclick="navigateTo('home')" class="nav-link">Home</button>
+        <button onclick="navigateTo('courses')" class="nav-link">Courses</button>
+        <button onclick="navigateTo('workshops')" class="nav-link">Workshops</button>
+        <button onclick="navigateTo('resources')" class="nav-link">Resources</button>
+        <button onclick="navigateTo('blog')" class="nav-link">Blog</button>
+        <button onclick="navigateTo('community')" class="nav-link">Community</button>
+      </div>
+
+      <div class="nav-right">
+        <button onclick="navigateTo('login')" class="login-btn">Login</button>
+        <button class="mobile-menu-btn mobile-only" id="mobile-menu-btn">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu hidden mobile-only" id="mobile-menu">
+      <button onclick="navigateTo('home')" class="mobile-nav-link">Home</button>
+      <button onclick="navigateTo('courses')" class="mobile-nav-link">Courses</button>
+      <button onclick="navigateTo('workshops')" class="mobile-nav-link">Workshops</button>
+      <button onclick="navigateTo('resources')" class="mobile-nav-link">Resources</button>
+      <button onclick="navigateTo('blog')" class="mobile-nav-link">Blog</button>
+      <button onclick="navigateTo('community')" class="mobile-nav-link">Community</button>
+    </div>
+  </header>
+
+  <main class="page">
+    <!-- About Us Page -->
+    <section class="about-section">
+      <h1 class="section-title">About TechLearn</h1>
+
+      <div class="mission-card">
+        <div class="mission-grid">
+          <div class="mission-text">
+            <h2 class="mission-title">Our Mission</h2>
+            <p>We believe that quality technology education should be accessible to everyone. Our mission is to empower individuals with the skills needed to thrive in the digital economy.</p>
+            <p>Founded in 2020, TechLearn has helped over 50,000 students transform their careers through our comprehensive learning programs.</p>
+          </div>
+          <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/60815f65-7ec9-4c29-a1f9-767828ee9bb1.png"
+            alt="Diverse group of technology professionals collaborating in a modern office environment" class="mission-image" onerror="this.style.display='none'" />
+        </div>
+      </div>
+
+      <div class="team-section">
+        <h2 class="section-subtitle">Meet Our Team</h2>
+        <div class="team-grid">
+          <div class="team-member">
+            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/b06f15e0-c8e7-4383-b90f-14aff908a2c4.png"
+              alt="Senior technology educator with expertise in software development and cloud computing" class="team-photo" onerror="this.style.display='none'" />
+            <h3 class="team-name">Jeevan Dada</h3>
+            <p class="team-role">Chief Learning Officer</p>
+            <p class="team-info">Former Google Engineer</p>
+          </div>
+          <!-- More team members can be added here -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h3 class="footer-title">TechLearn</h3>
+        <p class="footer-desc">Empowering the next generation of technology professionals through quality education.</p>
+      </div>
+      <div>
+        <h4 class="footer-subtitle">Quick Links</h4>
+        <ul class="footer-list">
+          <li><button onclick="navigateTo('courses')" class="footer-link">Courses</button></li>
+          <li><button onclick="navigateTo('workshops')" class="footer-link">Workshops</button></li>
+          <li><button onclick="navigateTo('resources')" class="footer-link">Resources</button></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-subtitle">Support</h4>
+        <ul class="footer-list">
+          <li><button onclick="navigateTo('contact')" class="footer-link">Contact Us</button></li>
+          <li><button onclick="navigateTo('about')" class="footer-link">About</button></li>
+          <li><a href="#" class="footer-link">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-subtitle">Connect</h4>
+        <div class="social-icons">
+          <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>
+          <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2024 TechLearn. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../assets/script.js"></script>
+</body>
+
+</html>

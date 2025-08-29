@@ -1,0 +1,93 @@
+/* Contact Page Styles */
+
+body {
+  background-color: #f9fafb;
+  font-family: sans-serif;
+}
+
+.main-content {
+  min-height: 100vh;
+}
+
+/* Section */
+.contact-section {
+  padding: 3rem 1.5rem;
+}
+
+.contact-section .section-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+/* Wrapper */
+.contact-wrapper {
+  background: #ffffff;
+  border-radius: 1rem;
+  padding: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3.5rem;
+}
+
+@media (min-width: 768px) {
+  .contact-wrapper {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Form */
+.contact-form .form-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+.contact-form form input,
+.contact-form form textarea {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid #ccc;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+
+.contact-form form button {
+  background-color: #2563eb;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.contact-form form button:hover {
+  background-color: #1e40af;
+}
+
+/* Info */
+.contact-info h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+  color: #374151;
+}
+
+.info-item i {
+  color: #2563eb;
+  margin-right: 0.75rem;
+  font-size: 1.1rem;
+}
